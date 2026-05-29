@@ -1,0 +1,17 @@
+stages:
+  - build
+  - test
+
+build-job:
+  stage: build
+  script:
+    - gcc src/SRVEasyComms.c -o SRVEasyComms
+    - echo "Build successful."
+
+test-job:
+  stage: test
+  script:
+    - echo "Running basic test..."
+    - ./SRVEasyComms &
+    - sleep 10
+    - pkill SRVEasyComms || true

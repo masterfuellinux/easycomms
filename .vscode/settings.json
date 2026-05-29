@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "*.c": "c",
+        "*.h": "c"
+    },
+    "editor.tabSize": 4,
+    "editor.detectIndentation": false,
+    "code-runner.executorMap": {
+         "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt && copy $fileNameWithoutExt.exe C:\\MasterFuel\\Services\\SRVEasyComms.exe && C:\\MasterFuel\\Services\\SRVEasyComms.exe"
+    },
+    "code-runner.runInTerminal": true
+}
+
